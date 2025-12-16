@@ -1,0 +1,114 @@
+############################
+# Java / Maven
+############################
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+*.log
+
+# Maven specific
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+.mvn/wrapper/maven-wrapper.js
+.mvn/wrapper/maven-wrapper.sh
+
+############################
+# Spring Boot
+############################
+*.pid
+*.out
+
+############################
+# IntelliJ / VSCode / Eclipse
+############################
+.idea/
+*.iws
+*.ipr
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+bin/
+
+############################
+# OS Files
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# Node / Frontend (if added later)
+############################
+node_modules/
+dist/
+build/
+
+############################
+# Docker
+############################
+**/.dockerignore
+**/docker-compose.override.yml
+**/docker-compose.local.yml
+
+############################
+# Terraform
+############################
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+############################
+# Helm
+############################
+helm/**/charts/
+helm/**/tmp/
+helm/**/values.local.yaml
+helm/**/values.dev.yaml
+helm/**/values.prod.yaml
+
+############################
+# Kubernetes
+############################
+*.kubeconfig
+kubeconfig
+.kube/
+
+############################
+# Logs
+############################
+logs/
+*.log
+*.trace
+*.stacktrace
+
+############################
+# Environment / Secrets
+############################
+.env
+.env.*
+*.secret
+*.key
+*.pem
+*.crt
+
+############################
+# Python (if used for scripts)
+############################
+__pycache__/
+*.pyc
+
+############################
+# Misc
+############################
+*.swp
+*.swo

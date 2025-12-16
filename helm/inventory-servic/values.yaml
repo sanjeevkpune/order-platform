@@ -1,0 +1,20 @@
+image:
+  repository: <your-account-id>.dkr.ecr.ap-south-1.amazonaws.com/inventory-service
+  tag: "latest"
+  pullPolicy: IfNotPresent
+
+replicaCount: 2
+
+service:
+  type: ClusterIP
+  port: 8081
+
+ingress:
+  enabled: true
+  className: alb
+  hosts:
+    - host: inventory.local
+      path: /
+  annotations:
+    kubernetes.io/ingress.class: alb
+    alb.ingress.kubernetes.io/scheme: internet-facing

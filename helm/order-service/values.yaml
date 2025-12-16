@@ -1,0 +1,20 @@
+image:
+  repository: <your-account-id>.dkr.ecr.ap-south-1.amazonaws.com/order-service
+  tag: "latest"
+  pullPolicy: IfNotPresent
+
+replicaCount: 2
+
+service:
+  type: ClusterIP
+  port: 8080
+
+ingress:
+  enabled: true
+  className: alb
+  hosts:
+    - host: orders.local
+      path: /
+  annotations:
+    kubernetes.io/ingress.class: alb
+    alb.ingress.kubernetes.io/scheme: internet-facing
